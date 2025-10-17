@@ -1,0 +1,21 @@
+body{
+    background-color: #D8BFD8;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+input, button{
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+}
